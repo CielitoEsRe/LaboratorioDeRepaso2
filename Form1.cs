@@ -302,8 +302,14 @@ namespace LaboratorioDeRepaso2
             MostrarAlquiler();
         }
 
-       
-        
+        private void tabControl2_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (tabControl2.SelectedIndex == 2)
+            {
+                comboBoxPlaca.ValueMember = "Placa";
+                comboBoxPlaca.DataSource = vehiculos;
+            }
+        }
     }
 }
 

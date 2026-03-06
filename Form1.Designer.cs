@@ -58,9 +58,9 @@
             this.label16 = new System.Windows.Forms.Label();
             this.dataGridViewAlquileres = new System.Windows.Forms.DataGridView();
             this.tabPage8 = new System.Windows.Forms.TabPage();
-            this.dataGridViewReporte = new System.Windows.Forms.DataGridView();
-            this.buttonMasKilometros = new System.Windows.Forms.Button();
             this.buttonReporte = new System.Windows.Forms.Button();
+            this.buttonMasKilometros = new System.Windows.Forms.Button();
+            this.dataGridViewReporte = new System.Windows.Forms.DataGridView();
             this.tabControl2.SuspendLayout();
             this.tabPage5.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewClientes)).BeginInit();
@@ -86,6 +86,7 @@
             this.tabControl2.SelectedIndex = 0;
             this.tabControl2.Size = new System.Drawing.Size(1268, 567);
             this.tabControl2.TabIndex = 0;
+            this.tabControl2.SelectedIndexChanged += new System.EventHandler(this.tabControl2_SelectedIndexChanged);
             // 
             // tabPage5
             // 
@@ -130,7 +131,6 @@
             this.tabPage6.TabIndex = 1;
             this.tabPage6.Text = "Vehiculos";
             this.tabPage6.UseVisualStyleBackColor = true;
-            this.tabPage6.Click += new System.EventHandler(this.tabPage6_Click);
             // 
             // dataGridViewVehiculos
             // 
@@ -367,15 +367,15 @@
             this.tabPage8.Text = "Reportes";
             this.tabPage8.UseVisualStyleBackColor = true;
             // 
-            // dataGridViewReporte
+            // buttonReporte
             // 
-            this.dataGridViewReporte.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridViewReporte.Location = new System.Drawing.Point(79, 30);
-            this.dataGridViewReporte.Name = "dataGridViewReporte";
-            this.dataGridViewReporte.RowHeadersWidth = 51;
-            this.dataGridViewReporte.RowTemplate.Height = 24;
-            this.dataGridViewReporte.Size = new System.Drawing.Size(700, 415);
-            this.dataGridViewReporte.TabIndex = 0;
+            this.buttonReporte.Location = new System.Drawing.Point(981, 256);
+            this.buttonReporte.Name = "buttonReporte";
+            this.buttonReporte.Size = new System.Drawing.Size(141, 70);
+            this.buttonReporte.TabIndex = 2;
+            this.buttonReporte.Text = "Ver Reporte";
+            this.buttonReporte.UseVisualStyleBackColor = true;
+            this.buttonReporte.Click += new System.EventHandler(this.buttonReporte_Click_1);
             // 
             // buttonMasKilometros
             // 
@@ -387,15 +387,15 @@
             this.buttonMasKilometros.UseVisualStyleBackColor = true;
             this.buttonMasKilometros.Click += new System.EventHandler(this.buttonMasKilometros_Click_1);
             // 
-            // buttonReporte
+            // dataGridViewReporte
             // 
-            this.buttonReporte.Location = new System.Drawing.Point(981, 256);
-            this.buttonReporte.Name = "buttonReporte";
-            this.buttonReporte.Size = new System.Drawing.Size(141, 70);
-            this.buttonReporte.TabIndex = 2;
-            this.buttonReporte.Text = "Ver Reporte";
-            this.buttonReporte.UseVisualStyleBackColor = true;
-            this.buttonReporte.Click += new System.EventHandler(this.buttonReporte_Click_1);
+            this.dataGridViewReporte.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridViewReporte.Location = new System.Drawing.Point(79, 30);
+            this.dataGridViewReporte.Name = "dataGridViewReporte";
+            this.dataGridViewReporte.RowHeadersWidth = 51;
+            this.dataGridViewReporte.RowTemplate.Height = 24;
+            this.dataGridViewReporte.Size = new System.Drawing.Size(700, 415);
+            this.dataGridViewReporte.TabIndex = 0;
             // 
             // Form1
             // 
